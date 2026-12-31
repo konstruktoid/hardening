@@ -650,7 +650,7 @@ https://public.cyber.mil/stigs/downloads/?_dl_facet_stigs=operating-systems%2Cun
 https://www.cisecurity.org/benchmark/distribution_independent_linux/[CIS Distribution Independent Linux Benchmark] +
 https://www.cisecurity.org/benchmark/ubuntu_linux/[CIS Ubuntu Linux Benchmark] +
 https://www.ncsc.gov.uk/collection/end-user-device-security/platform-specific-guidance/ubuntu-18-04-lts[EUD Security Guidance: Ubuntu 18.04 LTS] +
-https://wiki.ubuntu.com/Security/Features +
+https://documentation.ubuntu.com/security/security-features/security-features-overview/ +
 https://help.ubuntu.com/community/StricterDefaults +
 
 == Contributing
